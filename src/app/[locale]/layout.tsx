@@ -7,7 +7,7 @@ export default async function LocaleLayout({
   params,
 }: {
   children: React.ReactNode;
-  params: Promise<{ locale: "es" | "en" }>;
+  params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
   const messages = (await import(`@/messages/${locale}.json`)).default;
