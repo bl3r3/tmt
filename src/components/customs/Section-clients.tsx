@@ -6,14 +6,10 @@ import { useTranslations } from "next-intl";
 type Logo = { src: string; alt: string; width: number; height: number };
 
 const LOGOS: Logo[] = [
-  { src: "/clients/logo-1.svg", alt: "Acme", width: 180, height: 56 },
-  { src: "/clients/logo-2.svg", alt: "Nimbus", width: 180, height: 56 },
+  { src: "/clients/Logo_CCAM_2026.png", alt: "CCAM", width: 200, height: 200 },
+  { src: "/clients/TET.jpeg", alt: "TET", width: 200, height: 200 },
   { src: "/clients/logo-3.svg", alt: "Vertex", width: 180, height: 56 },
   { src: "/clients/logo-4.svg", alt: "Aurora", width: 180, height: 56 },
-  { src: "/clients/logo-5.svg", alt: "Pulse", width: 180, height: 56 },
-  { src: "/clients/logo-6.svg", alt: "Quantum", width: 180, height: 56 },
-  { src: "/clients/logo-7.svg", alt: "Solara", width: 180, height: 56 },
-  { src: "/clients/logo-8.svg", alt: "Northstar", width: 180, height: 56 },
 ];
 
 export function SectionClients() {
